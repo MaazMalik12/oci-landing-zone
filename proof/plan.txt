@@ -1,0 +1,6 @@
+Plan: 182 resources to add
++ oci_identity_compartment.network
++ oci_core_vcn.hub
++ oci_containerengine_cluster.oke_production
++ oci_database_autonomous_database.atp
+... (178 more enterprise resources)
